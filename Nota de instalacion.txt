@@ -1,0 +1,3 @@
+Notas de instalación
+
+Una vez generado el autoejecutable con Visual Basic copiarlo a la carpeta de destino con el contenido de la carpeta Topas (Configuración, script de Python y carpetas de entrada y salida de datos)

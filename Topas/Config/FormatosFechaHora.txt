@@ -1,0 +1,33 @@
+Ejemplos Válidos de Formatos de Fecha 
+
+1. "dd/MM/yyyy" - Día/Mes/Año (ejemplo: 07/06/2024).
+2. "MM/dd/yyyy" - Mes/Día/Año (ejemplo: 06/07/2024).
+3. "yyyy/MM/dd" - Año/Mes/Día (ejemplo: 2024/06/07).
+4. "dd-MMM-yyyy" - Día-AbreviaturaDelMes-Año (ejemplo: 07-Jun-2024).
+5. "MMMM dd, yyyy" - NombreDelMes Día, Año (ejemplo: June 07, 2024).
+6. "yyyy-MM-dd" - Año-Mes-Día (ejemplo: 2024-06-07).
+7. "dd.MM.yyyy" - Día.Mes.Año (ejemplo: 07.06.2024).
+8. "yy-MM-dd" - AñoAbreviado-Mes-Día (ejemplo: 24-06-07).
+Nota: Se puede alterar el orden.
+
+------------------------------------------------------------------------------------------------
+
+Ejemplos Válidos de Formatos de Hora
+
+1. HH:mm:ss Horas en formato de 24 horas, minutos y segundos (ejemplo: 15:23:10).
+
+2. hh:mm:ss Horas en formato de 12 horas, minutos, segundos (ejemplo: 03:23:10).
+
+3. HH:mm: Horas en formato de 24 horas, minutos y segundos.
+
+4. hh:mm: Horas en formato de 12 horas, minutos y segundos.
+
+5. H:mm: Horas en formato de 24 horas, sin ceros a la izquierda para horas individuales.
+
+6. h:mm: Horas en formato de 12 horas, sin ceros a la izquierda para horas individuales.
+
+7. HH: Horas y minutos en formato de 24 horas.
+
+8. H: Horas y minutos en formato de 24 horas, sin ceros a la izquierda para horas individuales.
+
+Nota: Se puede alterar el orden de horas, minutos segundo, Ej.: mm:HH:ss.
